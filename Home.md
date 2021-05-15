@@ -16,4 +16,4 @@
 4. 而这种源码级别（不影响最终渲染效果）的换行，做行级对照的意义只在于 Pull 英文源站改动时减少 conflicts，方便维护，中文主站点目前采用该方案（见文初链接）；
 5. 本仓库采用独立的文件夹存放中文翻译件，所以 Pull 英文源站不存在任何 conflicts，目前 KMM 一个版本的 commits 大约在 30+ 个（以1.4.3x -> 1.5.0 为例），我们的流程是 Diff 出这 30 个 commits 对应的文件改动，然后建立对应文件的 issue，直接改中文版本，逐段进行即可。
 
-![](2bab-images.lastmayday.com/blog/20210515221508.png?imageslim)
+![](https://2bab-images.lastmayday.com/blog/20210515221508.png?imageslim)
